@@ -1,8 +1,12 @@
 # 🎼 Императорскій Фонографъ
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![Status](https://shields.io)
+<p>
+  <img src="https://shields.io" alt="Platform">
+  <img src="https://shields.io" alt="Language">
+  <img src="https://shields.io" alt="Status">
+</p>
+
+
 
 
 Музыкальное Android-приложение, переносящее механику современных стриминговых сервисов в эпоху **Великих реформ Александра II (1860–1870-е гг.)**. 
