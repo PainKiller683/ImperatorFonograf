@@ -11,7 +11,7 @@
 
 Актуальная тестовая сборка доступна для установки на Android-смартфоны:
 
-👉 **[Скачать ImperatorFonograf v0.1.0-beta (.apk)]([https://github.com](https://github.com/PainKiller683/ImperatorFonograf/releases/tag/v0.1.0-beta))**
+👉 <a href="https://github.com/PainKiller683/ImperatorFonograf/releases/download/v0.1.0-beta/ImperatorFonograf-v0.1-beta.apk.apk"><b>Скачать ImperatorFonograf v0.1.0-beta (.apk)</b></a>
 
 > **Инструкция по установке:** скачайте `.apk` файл на телефон, откройте его и при запросе системы разрешите установку из неизвестных источников (браузера или мессенджера). Весь аудиоархив и обложки уже вшиты внутрь приложения — интернет для работы не требуется.
 
