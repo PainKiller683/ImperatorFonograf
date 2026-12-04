@@ -1,11 +1,5 @@
 # 🎼 Императорскій Фонографъ
 
-<p>
-  <img src="https://shields.io" alt="Platform">
-  <img src="https://shields.io" alt="Language">
-  <img src="https://shields.io" alt="Status">
-</p>
-
 
 
 
