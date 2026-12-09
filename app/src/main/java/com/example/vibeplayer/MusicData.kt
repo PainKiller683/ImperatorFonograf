@@ -16,8 +16,9 @@ data class Track(
     val title: String,
     val artist: String,
     val duration: String,
-    @DrawableRes val coverResId: Int? = null,
-    @RawRes val audioResId: Int? = null
+    val isModernBridge: Boolean = false,
+    @param:DrawableRes val coverResId: Int? = null,
+    @param:RawRes val audioResId: Int? = null
 )
 
 data class EstatePlaylist(
@@ -26,9 +27,10 @@ data class EstatePlaylist(
     val subtitle: String,
     val eraNote: String,
     val gradientColors: List<Color>,
-    @DrawableRes val coverResId: Int? = null,
+    @param:DrawableRes val coverResId: Int? = null,
     val tracks: List<Track>
 )
+
 
 object ReformMusicRepository {
     val playlists = listOf(
